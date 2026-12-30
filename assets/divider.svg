@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="8" viewBox="0 0 860 8" role="img" aria-label="Animated divider">
+  <defs>
+    <linearGradient id="flow" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="repeat">
+      <stop offset="0" stop-color="#1f6feb"/>
+      <stop offset="0.33" stop-color="#8957e5"/>
+      <stop offset="0.66" stop-color="#f778ba"/>
+      <stop offset="1" stop-color="#1f6feb"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="860 0" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="2" width="860" height="4" rx="2" fill="url(#flow)">
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="3s" repeatCount="indefinite"/>
+  </rect>
+</svg>
